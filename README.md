@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi, I'm Muhammad Hamza 👋
 
-<!--
-**hamzamuhammad-art/hamzamuhammad-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist** · MS Data Science, University of Naples Federico II · based in Naples, Italy 🇮🇹
 
-Here are some ideas to get you started:
+I work where **machine learning meets economics**: forecasting, risk analytics, and turning messy real-world data into decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 About me
+- 🎓 **MS Data Science** (economic data science track), University of Naples Federico II, 2026
+- 🎓 **BS Computer Science**, University of Sindh, Jamshoro, 2022
+- 🔬 Visiting Researcher, **Istanbul University** (master's thesis research)
+- 🌍 Erasmus exchange at the University of Novi Sad (International Economics) + 7 Erasmus+ programmes across Europe
+- 🗣️ English (C1) · Italian (B1) · Urdu · Sindhi · Punjabi
+
+### 🛠️ Projects
+| Project | What it is |
+|---|---|
+| **EEG-based Depression Detection** | BS final-year project; I led a 3-person team classifying depression from EEG signals |
+| **Look-alike Road Anomaly Detection** | Segmentation research extending RbA / Mask2Former |
+| **AI Trading Agent** | Personal Python project for automated, data-driven trading |
+
+### 🧰 Tech stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 📫 Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/themuhammadhamzaarain)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:hamzamuhammad0398@gmail.com)
+
+*Open to data science roles and PhD opportunities in Europe.*
