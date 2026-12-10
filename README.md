@@ -14,7 +14,8 @@ I work where **machine learning meets economics**: forecasting, risk analytics, 
 ### 🛠️ Projects
 | Project | What it is |
 |---|---|
-| **EEG-based Depression Detection** | BS final-year project; I led a 3-person team classifying depression from EEG signals |
+| [**EEG-based Depression Detection**](https://github.com/hamzamuhammad-art/eeg-depression-detection) | BS final-year project; I led a 3-person team detecting depression from 4-electrode Muse EEG (≈92% accuracy) |
+| [**Household Waste Classification**](https://github.com/hamzamuhammad-art/household-waste-classification) | 12-class image classifier with PyTorch: CNN vs. fine-tuned EfficientNet-B0 (93.8% test accuracy) |
 | **Look-alike Road Anomaly Detection** | Segmentation research extending RbA / Mask2Former |
 | **AI Trading Agent** | Personal Python project for automated, data-driven trading |
 
