@@ -17,7 +17,6 @@ I work where **machine learning meets economics**: forecasting, risk analytics, 
 | [**Early Warning System for EU Economic Crises**](https://github.com/hamzamuhammad-art/early-warning-eu-crises) | MSc thesis: predicts next-year economic crises in 30 advanced economies with XGBoost (AUROC 0.72 on unseen 2019–2023 shocks), explained with SHAP |
 | [**EEG-based Depression Detection**](https://github.com/hamzamuhammad-art/eeg-depression-detection-4ch) | BS final-year project (team lead): depression detection from 4 low-cost EEG electrodes on public data (116 people), subject-wise evaluation (AUC 0.71) |
 | [**Household Waste Classification**](https://github.com/hamzamuhammad-art/household-waste-classification) | 12-class image classifier with PyTorch: CNN vs. fine-tuned EfficientNet-B0 (93.8% test accuracy) |
-| **Look-alike Road Anomaly Detection** | Segmentation research extending RbA / Mask2Former |
 | **AI Trading Agent** | Personal Python project for automated, data-driven trading |
 
 ### 🧰 Tech stack
